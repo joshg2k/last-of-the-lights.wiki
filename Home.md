@@ -6,7 +6,7 @@
 *The hazy band of the galaxy has gone completely dark, and only a single star remains in the center of your screen.*
 
 # Player's Introduction
-*A fleet of starships appears from off screen flying away from the single star, towards the camera, and matching the camera's speed. The single star fades out behind the fleet, and the camera slowly pivots around the fleet to reveal a small star in the distance surrounded by a much closer asteroid belt.*
+*A fleet of starships appears from off screen flying away from the single star, heading towards the camera, but not getting any closer to the camera. The single star fades out behind the fleet, and the camera slowly pivots around the fleet to reveal a small star in the distance surrounded by a much closer asteroid belt.*
 
 > **Male Pilot 1 (calmly):** "We're coming up on Alpha Arae now. Prepare the fighters."
 >
