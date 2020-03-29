@@ -6,7 +6,7 @@
 *The hazy band of the galaxy has gone completely dark, and only a single star remains in the center of your screen.*
 
 # Player's Introduction
-*A fleet of starships appears from off screen.*
+*A fleet of starships appears from off screen. The screen pans slightly to show a small planet in the distance slightly obscured by an asteroid belt.*
 
 > **Male Pilot 1 (calmly):** "We're coming up on Alpha Arae now. Prepare the fighters."
 >
@@ -24,7 +24,7 @@
 >
 > **Female Pilot 1 (sarcastically):** "If we even make it there."
 
-*A high-pitch chirp can be heard, and small explosions of dim light are barely visible in the distance.*
+*A high-pitch chirp can be heard, and explosions of dim light are barely visible in the distance.*
 
 > **Male Pilot 3 (alarmingly):** "I'm detecting a small fleet heading our way! It looks like the colony knows we're here!"
 >
