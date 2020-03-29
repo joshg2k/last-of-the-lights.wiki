@@ -24,7 +24,7 @@
 >
 > **Female Pilot 1 (sarcastically):** "If we even make it there."
 
-*A high-pitch chirp can be heard, and explosions of dim light are barely visible in the distance.*
+*A high-pitch chirp can be heard, and explosions of dim light are barely visible in the asteroid belt.*
 
 > **Male Pilot 3 (alarmingly):** "I'm detecting a small fleet heading our way! It looks like the colony knows we're here!"
 >
