@@ -14,7 +14,7 @@
 >
 > **Female Pilot 1 (sarcastically):** "Oh, right! I can hear it now. 'Hello friends! How have things been since your star burnt out? Not so good, eh? Well, no matter! Our pitiful little star and handful of space rocks is surely enough to share with your entire colony. We were just keeping it warm for you!'"
 >
-> **Male Pilot 1 (frustrated):** "Enough! We all took an oath to protect our colony..."
+> **Male Pilot 1 (frustrated):** "Enough! You all know the drill: we protect our colony..."
 >
 > **Several Voices (mockingly):** "...at any cost, even if it violates the sovereignty of another colony."
 >
