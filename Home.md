@@ -41,5 +41,6 @@
 <li>Nomadic colonies come into conflict with each other and fight over remaining resources.</li>
 <li>Humans know that the stars will eventually burn out, so long-term survival requires harnessing black holes to produce energy.</li>
 <li>Winning moves you closer to the center of the galaxy and closer to long-term survival. As you progress competitively, you move closer to the center of your galaxy.</li>
+<li>As you play, you "level up" your account by collecting resources. These resources can be used to unlock cosmetics.</li>
 </ul>
 </details>
