@@ -32,8 +32,9 @@
 >
 > **Several Voices (in unison shouting):** "All for the colony!"
 
+<h1>Spoilers</h1>
 <details>
-<summary><h1>Spoilers</h1></summary>
+<summary>Show</summary>
 <ul>
 <li>Humans have already learned how to colonize multiple galaxies. If we ever support multiple regions, each would have its own galaxy.</li>
 <li>Suns have begun to burn out, forcing colonies to become nomadic.</li>
