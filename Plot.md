@@ -1,5 +1,5 @@
 # The Universe
-*Stars fill the screen, and the hazy band of a galaxy is distinctly visible. Slowly, stars begin to supernova and disappear.*
+*Stars fill the screen, and the hazy band of a galaxy is distinctly visible. Slowly, stars begin to gently supernova and disappear.*
 
 > **Narrator:** "We aren't made to live in the dark; it's not in our nature. Every child shares the experience of entering a dark room for the first time, and being overcome with paralyzing fear. What lurks beyond the light has been the essence of terror even before we ventured beyond our first star. And even though space is enveloped in darkness, the faint twinkling of stars always gave us a direction to travel in. So where are we to go now that the last of our lights are fading?"
 
