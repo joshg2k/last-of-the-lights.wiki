@@ -1,1 +1,1 @@
-[Plot](../Plot)
+[Plot](Plot)
