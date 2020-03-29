@@ -8,7 +8,7 @@
 # Player's Introduction
 *A fleet of starships appears from off screen.*
 
-> **Male Pilot 1 (calmly):** "We're coming up on OGLE-TR-122b now. Prepare the fighters."
+> **Male Pilot 1 (calmly):** "We're coming up on Alpha Arae now. Prepare the fighters."
 >
 > **Male Pilot 2 (questioningly):** "You do realize that diplomacy is still an option, right? We haven't even made contact with this colony yet."
 >
@@ -18,15 +18,15 @@
 >
 > **Several Voices (mockingly):** "...at any cost, even if it violates the sovereignty of another colony."
 >
-> **Male Pilot 2 (defeatedly):** "We know, this isn't the first star we've raided. I just wish we didn't have to keep doing this."
+> **Male Pilot 2 (defeatedly):** "We know, this isn't our first time raiding a colony. I just wish we didn't have to keep doing this."
 >
-> **Male Pilot 1 (matter of factly):** "We are only a dozen stars away from the center of our galaxy now. Remember, this star is just a means to an end; reaching the blackhole is our only goal. Once there, we can harness all the energy we need to settle our colony."
+> **Male Pilot 1 (matter of factly):** "We are only a dozen stars away from the center of our galaxy now. This star will give us just enough energy to make the trip to Sagittarius A-Star. Remember, reaching the blackhole is our only goal. Once there, we can harness all the energy we need for our colony to re-settle permanently."
 >
 > **Female Pilot 1 (sarcastically):** "If we even make it there."
 
 *A high-pitch chirp can be heard, and small explosions of dim light are barely visible in the distance.*
 
-> **Male Pilot 3 (alarmingly):** "We're being sent a distress signal! It looks like the colony is already under attack!"
+> **Male Pilot 3 (alarmingly):** "I'm detecting a small fleet heading our way! It looks like the colony knows we're here!"
 >
 > **Male Pilot 1 (assertively):** "Get into wall formation! We need to strike before they have a chance to deploy any static defenses. And remember, the colony depends on us for its survival! All for the colony!"
 >
