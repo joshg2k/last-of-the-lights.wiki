@@ -32,7 +32,7 @@
 >
 > **Several Voices (in unison shouting):** "All for the colony!"
 
-# Notes
+# Summary
 - Humans have already learned how to colonize multiple galaxies. If we ever support multiple regions, each would have its own galaxy.
 - Suns have begun to burn out, forcing colonies to become nomadic.
 - Nomadic colonies come into conflict with each other and fight over remaining resources.
