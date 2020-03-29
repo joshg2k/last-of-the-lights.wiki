@@ -32,11 +32,13 @@
 >
 > **Several Voices (in unison shouting):** "All for the colony!"
 
-<details> 
-  <summary>Spoilers</summary>
-  - Humans have already learned how to colonize multiple galaxies. If we ever support multiple regions, each would have its own galaxy.
-- Suns have begun to burn out, forcing colonies to become nomadic.
-- Nomadic colonies come into conflict with each other and fight over remaining resources.
-- Humans know that the stars will eventually burn out, so long-term survival requires harnessing black holes to produce energy.
-- Winning moves you closer to the center of the galaxy and closer to long-term survival. As you progress competitively, you move closer to the center of your galaxy.
-</details
+<details>
+<summary><h1>Spoilers</h1></summary>
+<ul>
+<li>Humans have already learned how to colonize multiple galaxies. If we ever support multiple regions, each would have its own galaxy.</li>
+<li>Suns have begun to burn out, forcing colonies to become nomadic.</li>
+<li>Nomadic colonies come into conflict with each other and fight over remaining resources.</li>
+<li>Humans know that the stars will eventually burn out, so long-term survival requires harnessing black holes to produce energy.</li>
+<li>Winning moves you closer to the center of the galaxy and closer to long-term survival. As you progress competitively, you move closer to the center of your galaxy.</li>
+</ul>
+</details>
