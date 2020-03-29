@@ -1,1 +1,1 @@
-Welcome to the fluffy-garbanzo wiki!
+[Plot](../Plot)
